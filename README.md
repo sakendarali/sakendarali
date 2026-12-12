@@ -9,16 +9,18 @@ Hi, I'm Sakendar Ali 👋<br>Computer Science Student | Software Developer | AI 
 
 ### 💻 Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,javascript,typescript,cpp,kotlin](https://skillicons.dev/icons?i=python,java,javascript,typescript,cpp,kotlin)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,java,javascript,typescript,cpp,kotlin](https://skillicons.dev/icons?i=python,java,javascript,typescript,cpp,kotlin)" alt="Programming Languages" /> \</p>
 
 ### 🌐 Web & Full-Stack Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind)" alt="Web Development" />
+\</p>
 
 ### 🧠 AI, Machine Learning & Data Science
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn)" />
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn)" alt="AI and Machine Learning" />
 \</p>
 
 - NumPy · Pandas · SciPy
@@ -27,17 +29,17 @@ Hi, I'm Sakendar Ali 👋<br>Computer Science Student | Software Developer | AI 
 
 ### 🗄️ Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis](https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis](https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis)" alt="Databases" />
+\</p>
 
 ### ⚙️ Tools & Platforms
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman,figma](https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman,figma)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman,figma](https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman,figma)" alt="Tools and Platforms" /> \</p>
 
 ### ☁️ Cloud & Deployment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,gcp,vercel,netlify](https://skillicons.dev/icons?i=aws,gcp,vercel,netlify)" />
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws,gcp,vercel,netlify](https://skillicons.dev/icons?i=aws,gcp,vercel,netlify)" alt="Cloud and Deployment" /> \</p>
 
 ### 🔗 Other Interests
 
