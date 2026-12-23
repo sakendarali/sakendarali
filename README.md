@@ -63,8 +63,6 @@ Docker · AWS · Git · GitHub
 | AI & Machine Learning | Intelligent Models & AI Applications |
 | AI & Automation | Autonomous Agents & Workflow Automation |
 
-## GitHub Statistics
-
 
 ## GitHub Statistics
 
